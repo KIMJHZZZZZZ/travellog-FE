@@ -1,0 +1,61 @@
+/* ═══════════════════════════════════════════════
+   TravelLog 디자인 토큰 — 화면설계서 10p 그대로
+   색을 바꾸고 싶으면 이 파일의 변수만 수정하면 된다
+   ═══════════════════════════════════════════════ */
+:root {
+  --color-primary: #3e93c0;      /* Sky — 메인 */
+  --color-primary-deep: #246284; /* 진한 강조 */
+  --color-accent: #f58c6e;       /* Sunset — 챗봇/CTA */
+  --color-sand: #f3c879;
+  --color-sage: #8fc1a9;
+  --color-text: #2b3a42;
+  --color-sub: #5e7079;
+  --color-faint: #9aaab2;
+  --color-line: #dce5ea;
+  --color-surface: #f5f9fb;
+  --color-surface-pale: #e7f2f8;
+  --color-error: #d96a5b;
+  --color-success: #5ba88a;
+  --radius: 12px;
+  --radius-pill: 999px;
+  --gnb-height: 60px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+  color: var(--color-text);
+  background: #fff;
+  line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+input, textarea { font-family: inherit; font-size: 15px; }
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.page { padding: 32px 0 80px; }
+
+/* 공통 버튼: 화면설계서 Button 컴포넌트 */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 10px 20px; border-radius: var(--radius-pill);
+  font-size: 15px; font-weight: 600; transition: opacity 0.15s;
+}
+.btn:hover { opacity: 0.85; }
+.btn-primary { background: var(--color-primary); color: #fff; }
+.btn-outline { background: #fff; color: var(--color-primary-deep); border: 1.5px solid var(--color-primary); }
+.btn-ghost { background: var(--color-surface); color: var(--color-text); }
+.btn-danger-outline { background: #fff; color: var(--color-error); border: 1.5px solid var(--color-error); }
+.btn-sm { padding: 6px 14px; font-size: 13px; }
+
+/* 공통 입력창 */
+.input {
+  width: 100%; padding: 11px 14px;
+  border: 1.5px solid var(--color-line); border-radius: var(--radius);
+  outline: none; transition: border-color 0.15s;
+}
+.input:focus { border-color: var(--color-primary); }
+.input.error { border-color: var(--color-error); }
+.field-error { color: var(--color-error); font-size: 13px; margin-top: 4px; }
+
+.section-title { font-size: 20px; font-weight: 700; margin-bottom: 16px; }
