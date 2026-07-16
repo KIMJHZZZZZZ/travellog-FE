@@ -1,0 +1,10 @@
+[build]
+  base = "app"
+  command = "npm run build"
+  publish = "dist"
+
+# SPA(vue-router history 모드) 새로고침/딥링크 404 방지
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
